@@ -1,0 +1,13 @@
+{
+  "name": "invoiceiq",
+  "version": "1.0.0",
+  "description": "InvoiceIQ — AI-powered invoicing and collections for small service businesses.",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "install-all": "cd server && npm install && cd ../client && npm install",
+    "build": "cd server && npm install && cd ../client && npm install && npm run build && cd ../server && npm run seed",
+    "start": "cd server && npm start",
+    "seed": "cd server && npm run seed"
+  }
+}
